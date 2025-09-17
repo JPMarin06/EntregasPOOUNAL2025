@@ -1,25 +1,25 @@
-# 🚀 Entregas de Programación Orientada a Objetos – 2025  
-**Universidad Nacional de Colombia**  
+# 🚀 Object-Oriented Programming Assignments – 2025  
+**National University of Colombia**  
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)  
-![POO](https://img.shields.io/badge/Paradigm-OOP-orange)  
+![OOP](https://img.shields.io/badge/Paradigm-OOP-orange)  
 ![UNAL](https://img.shields.io/badge/Made%20at-UNAL-green)  
 ![Status](https://img.shields.io/badge/Year-2025-lightgrey)  
 
 ---
 
-## 📌 Descripción  
-Este repositorio recopila las **entregas realizadas en la asignatura Programación Orientada a Objetos** durante el año 2025 en la Universidad Nacional de Colombia.  
+## 📌 Description  
+This repository gathers the **assignments developed for the Object-Oriented Programming course** during 2025 at the National University of Colombia.  
 
-Los proyectos fueron desarrollados en **Python** y abarcan los conceptos fundamentales de la programación orientada a objetos, aplicados a diferentes ejercicios prácticos de la materia.  
+The projects were developed in **Python** and cover the fundamental concepts of object-oriented programming, applied to different practical exercises from the course.  
 
-📚 **Autor:** Juan Pablo Marín Montoya  
-
----
-
-## 🎯 Objetivo del repositorio  
-Mostrar el proceso de aprendizaje y aplicación de la **Programación Orientada a Objetos** mediante ejercicios y proyectos prácticos, evidenciando el uso de Python como lenguaje principal.  
+📚 **Author:** Juan Pablo Marín Montoya  
 
 ---
 
-✨ *Repositorio creado como parte del curso de Programación Orientada a Objetos – Universidad Nacional de Colombia, 2025.*  
+## 🎯 Repository Objective  
+To showcase the learning process and application of **Object-Oriented Programming** through exercises and practical projects, highlighting the use of Python as the main programming language.  
+
+---
+
+✨ *Repository created as part of the Object-Oriented Programming course – National University of Colombia, 2025.*  
